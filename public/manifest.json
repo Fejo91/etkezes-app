@@ -1,0 +1,22 @@
+{
+  "name": "Heti Étrend",
+  "short_name": "Étrend",
+  "description": "Heti étlap: elkészítési módok, hozzávalók, kosár, szavatosság.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/images1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/images2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
